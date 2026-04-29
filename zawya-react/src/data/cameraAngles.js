@@ -1,0 +1,17 @@
+export const cameraAnglesData = [
+  { id: "ca-eye-level", nameEn: "Eye Level", nameAr: "على مستوى العين", desc: "منظور طبيعي محايد، الكاميرا في مستوى عين الموضوع تماماً.", prompt: "eye level angle, neutral perspective, natural viewpoint, straight on" },
+  { id: "ca-high-angle", nameEn: "High Angle", nameAr: "من فوق", desc: "الكاميرا من الأعلى تنظر للأسفل، يجعل الموضوع يبدو أصغر وأضعف.", prompt: "high angle shot, looking down, subject appears smaller, overhead perspective" },
+  { id: "ca-low-angle", nameEn: "Low Angle", nameAr: "من تحت", desc: "الكاميرا من الأسفل تنظر للأعلى، يجعل الموضوع يبدو أقوى وأكبر.", prompt: "low angle shot, looking up, subject appears dominant, powerful perspective" },
+  { id: "ca-birds-eye", nameEn: "Bird's Eye", nameAr: "عين الطائر", desc: "الكاميرا فوق مباشرة بزاوية 90 درجة، منظور الإله.", prompt: "bird's eye view, directly overhead, top down, god perspective" },
+  { id: "ca-worms-eye", nameEn: "Worm's Eye", nameAr: "عين الدودة", desc: "الكاميرا من الأرض تنظر للأعلى بشكل درامي للغاية.", prompt: "worm's eye view, extreme low angle, ground level looking up, dramatic upward perspective" },
+  { id: "ca-dutch-angle", nameEn: "Dutch Angle", nameAr: "زاوية مائلة", desc: "الكاميرا مائلة على محورها، تعطي إحساس بعدم الاستقرار والتوتر.", prompt: "dutch angle, tilted camera, canted horizon, tension and unease" },
+  { id: "ca-ots", nameEn: "Over the Shoulder", nameAr: "فوق الكتف", desc: "من فوق كتف شخصية باتجاه شخصية أخرى، يربط شخصين في نفس المشهد.", prompt: "over the shoulder, OTS angle, two character dialogue, shoulder in foreground" },
+  { id: "ca-pov", nameEn: "POV", nameAr: "من منظور الشخصية", desc: "الكاميرا ترى ما تراه الشخصية، المشاهد يعيش تجربتها.", prompt: "POV angle, point of view, first person perspective, character's eyes" },
+  { id: "ca-aerial", nameEn: "Aerial", nameAr: "جوي", desc: "من ارتفاع عالٍ كأنه من طائرة أو درون.", prompt: "aerial angle, drone perspective, high altitude view, sweeping overhead" },
+  { id: "ca-canted", nameEn: "Canted / Oblique", nameAr: "مائل خفيف", desc: "ميل خفي يعطي إحساساً بعدم التوازن دون أن يكون صارخاً.", prompt: "canted angle, slight tilt, subtle off-kilter, mild disorientation" },
+  { id: "ca-profile", nameEn: "Profile Shot", nameAr: "من الجانب", desc: "من الجانب تماماً 90 درجة، يُبرز السيلويت والملامح الجانبية.", prompt: "profile angle, side view, 90 degree side, silhouette, lateral perspective" },
+  { id: "ca-three-quarter", nameEn: "3/4 Angle", nameAr: "زاوية 45 درجة", desc: "زاوية 45 درجة، الأجمل للبورتريه والأكثر استخداماً في التصوير الفوتوغرافي.", prompt: "three quarter angle, 45 degree, most flattering portrait angle, natural perspective" },
+  { id: "ca-overhead-oblique", nameEn: "Overhead Oblique", nameAr: "من فوق بزاوية", desc: "من الأعلى لكن ليس مباشرة، يجمع بين العلو والعمق المكاني.", prompt: "overhead oblique, high angle with depth, not directly above, spatial depth" },
+  { id: "ca-ground-level", nameEn: "Ground Level", nameAr: "من الأرض", desc: "الكاميرا على مستوى الأرض، يُبرز الملمس والمقياس بشكل مميز.", prompt: "ground level angle, floor level, texture emphasis, scale perspective" },
+  { id: "ca-snorricam", nameEn: "Snorricam", nameAr: "كاميرا الجسم", desc: "كاميرا مثبتة على الجسم، الوجه ثابت والخلفية تتحرك حوله.", prompt: "snorricam, body mounted camera, face stays still, moving background, disorienting" },
+];
